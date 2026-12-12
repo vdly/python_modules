@@ -56,14 +56,14 @@ def test_watering_system() -> None:
         water_plant("Tomato")
         water_plant("lettuce")
         water_plant("carrot")
+        raise Exception()
     except PlantError as err:
         print(f"Caught PlantError: {err}")
         print("... ending test and returning to main")
         return
     finally:
         print("Closing watering system\n")
-
-    print("Cleanup always happens, even with error!")
+        print("Cleanup always happens, even with error!")
 
 
 if __name__ == "__main__":
